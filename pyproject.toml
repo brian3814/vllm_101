@@ -1,0 +1,32 @@
+[project]
+name = "vllm-101"
+version = "0.0.1"
+description = "LLM serving platform on Kubernetes (AKS) with vLLM: a long-running learning project"
+requires-python = ">=3.12,<3.13"
+dependencies = ["llm-tools"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "ruff>=0.9",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.workspace]
+members = ["tools", "experiments"]
+
+[tool.uv.sources]
+llm-tools = { workspace = true }
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tools/tests"]
+addopts = "-q"

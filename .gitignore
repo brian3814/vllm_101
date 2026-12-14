@@ -1,0 +1,39 @@
+# local-only notes (PLAN.md lives here)
+temp/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Notebooks / experiment outputs
+.ipynb_checkpoints/
+experiments/**/outputs/
+
+# Secrets / env
+.env
+*.env
+!.env.example
+
+# Model weights should never be committed
+*.safetensors
+*.gguf
+*.bin
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+
+# Editors / OS
+.vscode/
+.cursor/
+.idea/
+.DS_Store
