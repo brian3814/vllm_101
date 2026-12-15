@@ -7,6 +7,7 @@ dependencies = []
 
 [project.scripts]
 llm-verify = "llm_tools.verify:main"
+llm-mem = "llm_tools.mem:main"
 
 [build-system]
 requires = ["hatchling"]

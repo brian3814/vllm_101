@@ -29,8 +29,8 @@
 
 | 里程碑 | 內容 | 狀態 |
 |---|---|---|
-| M0 | 專案骨架、CI、環境檢查 | 進行中 |
-| M1 | LLM 基礎、`llm-mem` 記憶體估算工具 | |
+| M0 | 專案骨架、CI、環境檢查 | ✅ `v0.0.1` |
+| M1 | LLM 基礎、`llm-mem` 記憶體估算工具 | ✅ `v0.1.0` |
 | M2 | 用實驗看懂 vLLM、精讀 nano-vllm | |
 | M3 | vLLM 調校、benchmark 系統、chat UI | |
 | M4 | 容器化、本機 compose 整套環境 | |
@@ -57,9 +57,10 @@ make help     # 所有指令
 ## Repo 結構
 
 ```
-tools/          llm-verify（環境檢查）；之後加 llm-mem（記憶體估算）
-experiments/    學習與實驗：手寫 generate、sampling、vLLM 機制實驗
+tools/          llm-verify（環境檢查）、llm-mem（記憶體估算）
+experiments/    學習與實驗：手寫 generate、sampling、vLLM 機制實驗（見 experiments/README.md）
 .github/        CI：lint + 單元測試（CPU，不安裝 vLLM）
+docs/reports/   實驗報告（M1：docs/reports/m1-basics.md）
 ```
 
-之後會陸續加入 `bench/`、`ui/`、`gateway/`、`deploy/`（docker、compose、terraform、helm）和 `docs/`（ADR、報告、runbook）。
+之後會陸續加入 `bench/`、`ui/`、`gateway/`、`deploy/`（docker、compose、terraform、helm）和 `docs/` 的 ADR、runbook。
